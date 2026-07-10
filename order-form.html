@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Form - Online Book Store</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Global Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">📚 BookStore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="book-details.html">Book Details</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="order-form.html">Order Form</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="btn btn-warning btn-sm ms-2 text-dark fw-bold"
+                            href="signup.html">Sign Up</a></li>
+                </ul>
+                <div class="ms-3 text-white border-start ps-3 d-none d-lg-block">
+                    <small id="datetime-display"></small>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 bg-white p-4 rounded shadow-sm">
+                <h2 class="mb-4 text-center fw-bold">Book Order Form</h2>
+                <form onsubmit="handleFormSubmit(event)">
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Select Book</label>
+                        <select class="form-select" required>
+                            <option value="">Choose a book...</option>
+                            <option>HTML5 Standard Guide</option>
+                            <option>Mastering CSS3 Layouts</option>
+                            <option>The JavaScript Blueprint</option>
+                            <option>Core Java Programming</option>
+                            <option>C++ Plus Data Structures</option>
+                            <option>Think Like a C Programmer</option>
+                            <option>Python Crash Course</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Full Shipping Address</label>
+                        <textarea class="form-control" rows="3" required
+                            placeholder="Enter your full delivery address..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg w-100">Confirm Order</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Global Footer -->
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Online Book Store. All Rights Reserved.</p>
+            <small class="text-muted">NSDA Website Project Specification Sheet 06</small>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

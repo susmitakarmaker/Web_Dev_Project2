@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Online Book Store</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Global Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">📚 BookStore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="book-details.html">Book Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="order-form.html">Order Form</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="btn btn-warning btn-sm ms-2 text-dark fw-bold"
+                            href="signup.html">Sign Up</a></li>
+                </ul>
+                <div class="ms-3 text-white border-start ps-3 d-none d-lg-block">
+                    <small id="datetime-display"></small>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner (Fixed Library Background) -->
+    <section class="text-white text-center py-5"
+        style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=1200') no-repeat center center/cover;">
+        <div class="container py-5">
+            <h1 class="display-4 fw-bold">Welcome to Our Online Book Store</h1>
+            <p class="lead">Discover thousands of books tailored to your knowledge goals.</p>
+            <a href="categories.html" class="btn btn-warning btn-lg px-4 fw-bold">Browse Categories</a>
+        </div>
+    </section>
+
+    <!-- Featured Books Section -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4 fw-bold">Featured Books</h2>
+        <div class="row g-4">
+
+            <!-- Book 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=500"
+                        class="card-img-top mx-auto mt-3 rounded" alt="Coding Book"
+                        style="width: 160px; height: 220px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">The Art of Coding</h5>
+                        <p class="card-text text-muted small">A comprehensive guide to modern web programming
+                            methodologies.</p>
+                        <a href="book-details.html" class="btn btn-outline-primary w-100 mt-2">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=500"
+                        class="card-img-top mx-auto mt-3 rounded" alt="Frameworks Book"
+                        style="width: 160px; height: 220px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Mastering Frameworks</h5>
+                        <p class="card-text text-muted small">Dive deep into frontend and backend ecosystems seamlessly.
+                        </p>
+                        <a href="book-details.html" class="btn btn-outline-primary w-100 mt-2">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 3 (Fixed Technical Image) -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=500"
+                        class="card-img-top mx-auto mt-3 rounded" alt="Database Book"
+                        style="width: 160px; height: 220px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Database Architectures</h5>
+                        <p class="card-text text-muted small">Optimizing data queries and structures for modern
+                            applications.</p>
+                        <a href="book-details.html" class="btn btn-outline-primary w-100 mt-2">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Global Footer -->
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Online Book Store. All Rights Reserved.</p>
+            <small class="text-muted">NSDA Website Project Specification Sheet 06</small>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

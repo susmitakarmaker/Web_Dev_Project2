@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details - Online Book Store</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Global Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">📚 BookStore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="book-details.html">Book Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="order-form.html">Order Form</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="btn btn-warning btn-sm ms-2 text-dark fw-bold"
+                            href="signup.html">Sign Up</a></li>
+                </ul>
+                <div class="ms-3 text-white border-start ps-3 d-none d-lg-block">
+                    <small id="datetime-display"></small>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Books Collection Section -->
+    <div class="container my-5">
+        <h2 class="text-center fw-bold mb-5">Our Programming Books Collection</h2>
+        <div class="row row-cols-1 row-cols-md-3 row-cols-lg-4 g-4">
+
+            <!-- Book 1: HTML -->
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1621839673705-6617adf9e890?w=400"
+                        class="card-img-top mx-auto mt-3 rounded shadow-sm" alt="HTML5 Book"
+                        style="width: 140px; height: 190px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold mb-1">HTML5 Standard Guide</h6>
+                        <p class="text-muted small mb-2">Web Development</p>
+                        <p class="text-primary fw-bold small">$15.99</p>
+                        <a href="order-form.html" class="btn btn-warning btn-sm w-100 fw-bold">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 2: CSS -->
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=400"
+                        class="card-img-top mx-auto mt-3 rounded shadow-sm" alt="CSS3 Book"
+                        style="width: 140px; height: 190px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold mb-1">Mastering CSS3 Layouts</h6>
+                        <p class="text-muted small mb-2">Web Design</p>
+                        <p class="text-primary fw-bold small">$18.50</p>
+                        <a href="order-form.html" class="btn btn-warning btn-sm w-100 fw-bold">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 3: JavaScript -->
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=400"
+                        class="card-img-top mx-auto mt-3 rounded shadow-sm" alt="JavaScript Book"
+                        style="width: 140px; height: 190px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold mb-1">The JavaScript Blueprint</h6>
+                        <p class="text-muted small mb-2">Programming</p>
+                        <p class="text-primary fw-bold small">$29.99</p>
+                        <a href="order-form.html" class="btn btn-warning btn-sm w-100 fw-bold">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 4: Java -->
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400"
+                        class="card-img-top mx-auto mt-3 rounded shadow-sm" alt="Java Book"
+                        style="width: 140px; height: 190px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold mb-1">Core Java Programming</h6>
+                        <p class="text-muted small mb-2">Software Development</p>
+                        <p class="text-primary fw-bold small">$35.00</p>
+                        <a href="order-form.html" class="btn btn-warning btn-sm w-100 fw-bold">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 5: C++ -->
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?w=400"
+                        class="card-img-top mx-auto mt-3 rounded shadow-sm" alt="C++ Book"
+                        style="width: 140px; height: 190px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold mb-1">C++ Plus Data Structures</h6>
+                        <p class="text-muted small mb-2">Programming</p>
+                        <p class="text-primary fw-bold small">$28.00</p>
+                        <a href="order-form.html" class="btn btn-warning btn-sm w-100 fw-bold">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 6: C Programming -->
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=400"
+                        class="card-img-top mx-auto mt-3 rounded shadow-sm" alt="C Book"
+                        style="width: 140px; height: 190px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold mb-1">Think Like a C Programmer</h6>
+                        <p class="text-muted small mb-2">Basics</p>
+                        <p class="text-primary fw-bold small">$22.00</p>
+                        <a href="order-form.html" class="btn btn-warning btn-sm w-100 fw-bold">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 7: Python -->
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400"
+                        class="card-img-top mx-auto mt-3 rounded shadow-sm" alt="Python Book"
+                        style="width: 140px; height: 190px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold mb-1">Python Crash Course</h6>
+                        <p class="text-muted small mb-2">Data Science</p>
+                        <p class="text-primary fw-bold small">$32.50</p>
+                        <a href="order-form.html" class="btn btn-warning btn-sm w-100 fw-bold">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Global Footer -->
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Online Book Store. All Rights Reserved.</p>
+            <small class="text-muted">NSDA Website Project Specification Sheet 06</small>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

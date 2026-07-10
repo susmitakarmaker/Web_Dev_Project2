@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - Online Book Store</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Global Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">📚 BookStore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="book-details.html">Book Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="order-form.html">Order Form</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="btn btn-warning btn-sm ms-2 text-dark fw-bold"
+                            href="signup.html">Sign Up</a></li>
+                </ul>
+                <div class="ms-3 text-white border-start ps-3 d-none d-lg-block">
+                    <small id="datetime-display"></small>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb Area -->
+    <div class="container my-3">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb bg-light p-2 rounded">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Categories</li>
+            </ol>
+        </nav>
+    </div>
+
+    <!-- Main Content Layout -->
+    <div class="container my-4">
+        <div class="row">
+
+            <!-- Left Side: Interactive Sidebar Accordion -->
+            <div class="col-lg-3 mb-4">
+                <h5 class="fw-bold mb-3">Filter by Category</h5>
+                <div class="accordion shadow-sm" id="categoriesAccordion">
+
+                    <!-- Category 1 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button fw-bold py-2" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne">
+                                Web Development
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#categoriesAccordion">
+                            <div class="accordion-body p-2">
+                                <div class="list-group list-group-flush">
+                                    <a href="#"
+                                        class="list-group-item list-group-item-action border-0 py-1 small active rounded">HTML
+                                        & CSS Guides</a>
+                                    <a href="#"
+                                        class="list-group-item list-group-item-action border-0 py-1 small">JavaScript
+                                        Dynamic Frameworks</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed fw-bold py-2" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                Programming Languages
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#categoriesAccordion">
+                            <div class="accordion-body p-2">
+                                <div class="list-group list-group-flush">
+                                    <a href="#" class="list-group-item list-group-item-action border-0 py-1 small">Java
+                                        Core</a>
+                                    <a href="#"
+                                        class="list-group-item list-group-item-action border-0 py-1 small">Python Data
+                                        Science</a>
+                                    <a href="#" class="list-group-item list-group-item-action border-0 py-1 small">C /
+                                        C++ Basics</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Beautiful Books Grid with FIXED Images -->
+            <div class="col-lg-9">
+                <h5 class="fw-bold mb-3">Available Books in "Web Development"</h5>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+
+                    <!-- Book 1: HTML -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border-0 text-center">
+                            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=300"
+                                class="card-img-top mx-auto mt-3 rounded" alt="HTML Book"
+                                style="width: 120px; height: 160px; object-fit: cover;">
+                            <div class="card-body">
+                                <span class="badge bg-success mb-2">New</span>
+                                <h6 class="card-title fw-bold text-dark mb-1">HTML5 Standard Guide</h6>
+                                <p class="text-primary fw-bold mb-2">$15.99</p>
+                                <a href="book-details.html" class="btn btn-outline-primary btn-sm w-100">View
+                                    Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Book 2: CSS -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border-0 text-center">
+                            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=300"
+                                class="card-img-top mx-auto mt-3 rounded" alt="CSS Book"
+                                style="width: 120px; height: 160px; object-fit: cover;">
+                            <div class="card-body">
+                                <span class="badge bg-primary mb-2">Popular</span>
+                                <h6 class="card-title fw-bold text-dark mb-1">Mastering CSS3 Layouts</h6>
+                                <p class="text-primary fw-bold mb-2">$18.50</p>
+                                <a href="book-details.html" class="btn btn-outline-primary btn-sm w-100">View
+                                    Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Book 3: JavaScript -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border-0 text-center">
+                            <img src="https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=300"
+                                class="card-img-top mx-auto mt-3 rounded" alt="JS Book"
+                                style="width: 120px; height: 160px; object-fit: cover;">
+                            <div class="card-body">
+                                <span class="badge bg-danger mb-2">Hot</span>
+                                <h6 class="card-title fw-bold text-dark mb-1">The JavaScript Blueprint</h6>
+                                <p class="text-primary fw-bold mb-2">$29.99</p>
+                                <a href="book-details.html" class="btn btn-outline-primary btn-sm w-100">View
+                                    Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Global Footer -->
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Online Book Store. All Rights Reserved.</p>
+            <small class="text-muted">NSDA Website Project Specification Sheet 06</small>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
